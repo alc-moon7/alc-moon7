@@ -73,10 +73,10 @@
 
 ## GitHub Stats
 <p align="center">
-  <img alt="Profile details" src="https://raw.githubusercontent.com/alc-moon7/alc-moon7/main/profile-summary-card-output/algolia/0-profile-details.svg?v=50538726848" />
+  <img alt="Profile details" src="https://raw.githubusercontent.com/alc-moon7/alc-moon7/main/profile-summary-card-output/algolia/0-profile-details.svg?v=50680432460" />
 </p>
 
 <p align="center">
-  <img alt="GitHub stats" src="https://raw.githubusercontent.com/alc-moon7/alc-moon7/main/profile-summary-card-output/algolia/3-stats.svg?v=50538726848" />
-  <img alt="Top languages" src="https://raw.githubusercontent.com/alc-moon7/alc-moon7/main/profile-summary-card-output/algolia/1-repos-per-language.svg?v=50538726848" />
+  <img alt="GitHub stats" src="https://raw.githubusercontent.com/alc-moon7/alc-moon7/main/profile-summary-card-output/algolia/3-stats.svg?v=50680432460" />
+  <img alt="Top languages" src="https://raw.githubusercontent.com/alc-moon7/alc-moon7/main/profile-summary-card-output/algolia/1-repos-per-language.svg?v=50680432460" />
 </p>
